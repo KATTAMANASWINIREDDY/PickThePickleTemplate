@@ -1,8 +1,8 @@
 import { Button } from '@mui/material'
 
-const CustomButton = ({label, type}) => {
+const CustomButton = ({label, type, username, password}) => {
   return (
-    <Button variant="contained" color="primary" type={type}>
+    <Button variant="contained" color="primary" type={type} onClick={()=>console.log(username,password)}>
       {label}
     </Button>
   )

@@ -1,6 +1,6 @@
 import { Box } from '@mui/material'
 import './App.css'
-import { Login } from './components/Login'
+import { Login } from './components/Login' // Import the Register component that is not a default export[]
 import Register from './components/Register'
 
 function App() {
